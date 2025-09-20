@@ -1,0 +1,28 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner in =  new Scanner(System.in);
+
+        String menuChoice = "";
+        String menu = "D - Democrat  R - Republican  I - Indepedent  O - Other";
+
+        //input
+        System.out.println(menu);
+        System.out.println("Please input your party selection [D,R,I,O]: ");
+        menuChoice = in.nextLine();
+
+        if (menuChoice.equalsIgnoreCase("D")) {
+            System.out.println("You get a Democratic Donkey");
+        }
+        else if (menuChoice.equalsIgnoreCase ("R")) {
+            System.out.println("You get a Republican Elephant");
+        }
+        else if (menuChoice.equalsIgnoreCase("I")) {
+            System.out.println("You get an Indepedent Man");
+        }
+        else {
+            System.out.println("You choose other!");
+        }
+    }
+}
